@@ -1,0 +1,13 @@
+Perpus adalah aplikasi Android untuk PerpusDigital, perpustakaan digital gratis dengan 10.000 buku dalam 318 rak: novel, sastra Indonesia dan dunia, sejarah, filsafat, sosial, budaya, dan banyak lagi.
+
+Fitur:
+- Baca langsung di aplikasi (PDF dan EPUB) dengan posisi baca tersimpan
+- Simpan buku untuk dibaca offline tanpa internet
+- Rak pilihan dan rak penulis, dari Pramoedya Ananta Toer sampai Agatha Christie
+- Rekomendasi bacaan harian
+- Pencarian cepat dan filter format PDF/EPUB
+- Kartu kutipan dan halaman penulis
+- Bahasa Indonesia dan Inggris
+- Tanpa iklan, tanpa akun, gratis
+
+PerpusDigital dikelola secara mandiri untuk memperluas akses bacaan bermutu bagi semua orang. Selamat membaca!
