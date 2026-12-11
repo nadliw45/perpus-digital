@@ -6,6 +6,14 @@
 
 Perpus adalah aplikasi Android untuk [PerpusDigital](https://perpus.fauzy.eu.org), perpustakaan digital gratis dengan 10.000 buku dalam 318 rak: novel, sastra Indonesia dan dunia, sejarah, filsafat, sosial, budaya, dan banyak lagi.
 
+## Screenshot
+
+![Katalog Perpus](https://perpus2.fauzy.eu.org/screenshots/screenshot-1-katalog.png)
+
+![Kartu buku Perpus](https://perpus2.fauzy.eu.org/screenshots/screenshot-2-kartu-buku.png)
+
+![Mode baca Perpus](https://perpus2.fauzy.eu.org/screenshots/screenshot-3-mode-baca.png)
+
 ## Fitur
 
 - Baca langsung di aplikasi (PDF dan EPUB) dengan posisi baca tersimpan
