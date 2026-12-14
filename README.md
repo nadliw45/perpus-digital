@@ -1,10 +1,10 @@
 # Perpus
 
-<img src="https://perpus.fauzy.eu.org/icon-512.png" alt="Ikon Perpus" width="128">
+<img src="https://ibuku.web.id/favicon.svg" alt="Ikon Perpus" width="128">
 
-**Perpustakaan digital gratis 10.000 buku, baca dan simpan untuk offline.**
+**Perpustakaan digital gratis, baca dan simpan untuk offline.**
 
-Perpus adalah aplikasi Android untuk [PerpusDigital](https://perpus.fauzy.eu.org), perpustakaan digital gratis dengan 10.000 buku dalam 318 rak: novel, sastra Indonesia dan dunia, sejarah, filsafat, sosial, budaya, dan banyak lagi.
+Perpus adalah aplikasi Android untuk [iBuku](https://ibuku.web.id), perpustakaan digital gratis berisi ribuan buku: novel, sastra Indonesia dan dunia, sejarah, filsafat, sosial, budaya, dan banyak lagi.
 
 ## Screenshot
 
@@ -19,28 +19,28 @@ Perpus adalah aplikasi Android untuk [PerpusDigital](https://perpus.fauzy.eu.org
 - Baca langsung di aplikasi (PDF dan EPUB) dengan posisi baca tersimpan
 - Simpan buku untuk dibaca offline tanpa internet, tersimpan di penyimpanan aplikasi
 - Rak pilihan dan rak penulis, dari Pramoedya Ananta Toer sampai Agatha Christie
-- Rekomendasi bacaan harian
 - Pencarian cepat dan filter format PDF/EPUB
 - Kartu kutipan dan halaman penulis
-- Bahasa Indonesia dan Inggris
 - Tanpa iklan, tanpa akun, gratis
 
 ## Unduh
 
-- Situs: https://perpus.fauzy.eu.org
-- APK: lihat halaman **Releases** repo ini untuk file `perpusdigital.apk` terbaru.
+- Situs: https://ibuku.web.id
+- APK terbaru: https://github.com/nadliw45/perpus-digital/releases/latest/download/perpusdigital.apk
 
-Versi saat ini: **1.1.3** (versionCode 6), package `org.eu.fauzy.perpusdigital`, Android 7.0 (API 24) ke atas.
+Versi saat ini: **1.2.0** (versionCode 7), package `org.eu.fauzy.perpusdigital`, Android 7.0 (API 24) ke atas.
+
+Perubahan v1.2.0: aplikasi kini membuka domain baru **ibuku.web.id** (sebelumnya perpus.fauzy.eu.org), termasuk file buku dan sampul dari `cdn*.ibuku.web.id`. Tautan domain lama tetap dibuka di dalam aplikasi dan mengikuti redirect ke domain baru. Ditandatangani kunci yang sama dengan versi sebelumnya, jadi bisa dipasang menimpa versi lama tanpa menghapus data.
 
 ## Cara install
 
-1. Unduh `perpusdigital.apk` dari halaman Releases.
+1. Unduh `perpusdigital.apk` dari tautan di atas.
 2. Buka file-nya di HP Android, izinkan install dari sumber ini bila diminta.
 3. Buka aplikasi **Perpus**, pilih buku, dan selamat membaca.
 
 ## Catatan file APK di repo
 
-`perpusdigital.apk.b64` adalah salinan APK v1.1.3 dalam bentuk teks base64 (repo ini diisi lewat alat yang hanya menerima teks). Untuk mengubahnya kembali menjadi APK:
+`perpusdigital.apk.b64` adalah salinan APK v1.2.0 dalam bentuk teks base64 (repo ini diisi lewat alat yang hanya menerima teks). Untuk mengubahnya kembali menjadi APK:
 
 ```bash
 base64 -d perpusdigital.apk.b64 > perpusdigital.apk
@@ -49,9 +49,9 @@ sha256sum -c SHA256SUMS.txt
 
 ## Privasi
 
-Aplikasi tidak mengumpulkan data pribadi. Buku tersimpan offline dan posisi baca hanya ada di perangkat pengguna. Aplikasi memuat katalog dan buku dari perpus.fauzy.eu.org, jadi perlu internet untuk katalog dan unduhan buku.
+Aplikasi tidak mengumpulkan data pribadi. Buku tersimpan offline dan posisi baca hanya ada di perangkat pengguna. Aplikasi memuat katalog dan buku dari ibuku.web.id, jadi perlu internet untuk katalog dan unduhan buku.
 
 ## Kontak
 
 - Email: wildan@fauzy.eu.org
-- Situs: https://perpus.fauzy.eu.org
+- Situs: https://ibuku.web.id
