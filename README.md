@@ -8,11 +8,11 @@ Perpus adalah aplikasi Android untuk [iBuku](https://ibuku.web.id), perpustakaan
 
 ## Screenshot
 
-![Katalog Perpus](https://perpus2.fauzy.eu.org/screenshots/screenshot-1-katalog.png)
+![Katalog Perpus](https://ibuku.web.id/screenshots/screenshot-1-katalog.png)
 
-![Kartu buku Perpus](https://perpus2.fauzy.eu.org/screenshots/screenshot-2-kartu-buku.png)
+![Kartu buku Perpus](https://ibuku.web.id/screenshots/screenshot-2-kartu-buku.png)
 
-![Mode baca Perpus](https://perpus2.fauzy.eu.org/screenshots/screenshot-3-mode-baca.png)
+![Mode baca Perpus](https://ibuku.web.id/screenshots/screenshot-3-mode-baca.png)
 
 ## Fitur
 
@@ -26,7 +26,7 @@ Perpus adalah aplikasi Android untuk [iBuku](https://ibuku.web.id), perpustakaan
 ## Unduh
 
 - Situs: https://ibuku.web.id
-- APK terbaru: https://github.com/nadliw45/perpus-digital/releases/latest/download/perpusdigital.apk
+- APK terbaru: https://github.com/nadliw45/perpus-digital/releases/download/v1.2.0/perpusdigital-v1.2.0.apk
 
 Versi saat ini: **1.2.0** (versionCode 7), package `org.eu.fauzy.perpusdigital`, Android 7.0 (API 24) ke atas.
 
