@@ -38,10 +38,10 @@ Perubahan v1.2.0: aplikasi kini membuka domain baru **ibuku.web.id** (sebelumnya
 
 iBuku Reader adalah aplikasi Android pendamping iBuku: simpan EPUB/PDF di rak lokal dan baca offline, atau jelajahi katalog [ibuku.web.id](https://ibuku.web.id) lalu unduh buku langsung masuk rak. Ada daftar isi, penanda, sorotan + catatan, cari kata, statistik membaca, tema Sistem/Terang/Gelap, dan bahasa Indonesia/English. Tanpa akun, tanpa iklan, tanpa pelacakan.
 
-- APK terbaru: https://ibuku.web.id/ibuku-reader-v3.3.0.apk
-- Rilis: https://github.com/nadliw45/perpus-digital/releases/tag/reader-v3.3.0
-- Versi saat ini: **3.3.0** (versionCode 10), package `org.eu.fauzy.pembacaepub`, Android 7.0 (API 24) ke atas
-- SHA256: `f7d50cdf5b85ee8f630c48295be983f0648526b1227bcc1b93b011aa82d682c1`
+- APK terbaru: https://ibuku.web.id/ibuku-reader-v3.3.9.apk
+- Rilis: https://github.com/nadliw45/perpus-digital/releases/tag/reader-v3.3.9
+- Versi saat ini: **3.3.9** (versionCode 19), package `org.eu.fauzy.pembacaepub`, Android 7.0 (API 24) ke atas
+- SHA256: `e148392e1896a0909b560aa6a61668f0e3c7499b72f5ad737ec01ef942f66914`
 
 iBuku Reader terpisah dari aplikasi Perpus (package berbeda), jadi keduanya bisa terpasang bersamaan. Tautan **Download App** di ibuku.web.id kini mengarah ke iBuku Reader.
 
